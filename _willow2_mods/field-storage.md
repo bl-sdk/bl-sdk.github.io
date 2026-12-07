@@ -1,6 +1,7 @@
 ---
 pyproject_url: https://raw.githubusercontent.com/assassovich/bl2-weapon-collector/field-storage-v0.4.0/field_storage/pyproject.toml
 mod_categories: utility
+title: "Field Storage - Bank & Stash"
 ---
 
 **Preview release (0.4.0): public matchmaking has not been verified.**
