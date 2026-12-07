@@ -1,20 +1,20 @@
 ---
-pyproject_url: https://raw.githubusercontent.com/assassovich/bl2-weapon-collector/pickup-as-trash-vendor-v1.4.3/pickup_as_trash_vendor/pyproject.toml
+pyproject_url: https://raw.githubusercontent.com/assassovich/bl2-weapon-collector/pickup-as-trash-vendor-v1.4.4/pickup_as_trash_vendor/pyproject.toml
 mod_categories: loot utility
 ---
 
-A standalone mod for **Borderlands 2**. Tap **Secondary Use** to pick up the gear you are aiming at as trash. In solo play, tap it in a shop to buy one item as trash, or hold it in the world to collect nearby gear. With Weapon Collector enabled, the mod can dismantle only the gear collected during that hold and put its parts in your collection.
+A standalone mod for **Borderlands 2**. Tap **Secondary Use** to pick up the item you are aiming at as trash. In solo play, tap it in a shop to buy one item as trash, or hold it in the world to collect nearby loot. With Weapon Collector enabled, supported gear collected during that hold can be dismantled for parts.
 
 ## Install
 
 1. Install the [Willow2 Python SDK](https://bl-sdk.github.io/willow2-mod-db/).
 2. If the older [PickupAsTrash by Tominator](https://bl-sdk.github.io/willow2-mod-db/mods/pickupastrash/) is enabled, disable it in **Mods**; otherwise it handles the same key. You do not need to uninstall it or its libraries. Shop & Loot does not require them.
-3. With the game closed, put [`pickup_as_trash_vendor.sdkmod`](https://github.com/assassovich/bl2-weapon-collector/releases/download/pickup-as-trash-vendor-v1.4.3/pickup_as_trash_vendor.sdkmod) in `sdk_mods`, replacing the older file of the same name. **Do not unzip or rename it.** Restart and enable **PickupAsTrash — Shop & Loot** in **Mods**. The display name, options, hints and notices follow the game's language.
+3. With the game closed, put [`pickup_as_trash_vendor.sdkmod`](https://github.com/assassovich/bl2-weapon-collector/releases/download/pickup-as-trash-vendor-v1.4.4/pickup_as_trash_vendor.sdkmod) in `sdk_mods`, replacing the older file of the same name. **Do not unzip or rename it.** Restart and enable **PickupAsTrash — Shop & Loot** in **Mods**. The display name, options, hints and notices follow the game's language.
 4. For automatic dismantling only: also install and enable [Weapon Collector]({{ "/willow2-mod-db/mods/weapon-collector/" | relative_url }}). Pickup and purchases work without it.
 
 ## Tap: pick up one item as trash
 
-Aim at a piece of gear within normal pickup range. Look for **Pick up as trash** below the normal pickup prompt. It shows the game's **Secondary Use** binding (**Q** by default) and is hidden when there is no room in the backpack. Tap the shown key; once the game delivers the item to your backpack, the mod marks it as trash. This does not dismantle the item. Normal pickup is unchanged.
+Aim at gear or a sellable backpack item (such as a skin or head) within normal pickup range. Look for **Pick up as trash** below the normal pickup prompt. It shows the game's **Secondary Use** binding (**Q** by default) and is hidden when there is no room in the backpack. Tap the shown key; once the game delivers the item to your backpack, the mod marks it as trash. This does not dismantle the item. Ammo, currency and other immediate-use pickups keep their normal behavior.
 
 ## Tap: buy one item as trash
 
@@ -30,7 +30,7 @@ Aim at a piece of gear within normal pickup range. Look for **Pick up as trash**
 
 1. In solo play, stand near some dropped gear, or open a chest and aim at the loot inside it. Hold **Secondary Use**. For a chest, the hold targets one open container; unrelated drops beside it are left alone.
 2. With automatic dismantling **off**, new items stay in your backpack marked as trash. **Bulk pickup radius** changes how far the add-on looks.
-3. To dismantle new pickups as you collect them, enable **Auto-dismantle loot** in the add-on's options and enable **Weapon Collector**. Start with at least one free backpack slot. The add-on can reuse that slot while you keep holding. Gear collected during the hold can be destroyed even if it yields no new parts; existing trash in your backpack and protected items are left alone.
+3. To dismantle new gear as you collect it, enable **Auto-dismantle loot** in the add-on's options and enable **Weapon Collector**. Start with at least one free backpack slot. The add-on can reuse that slot while you keep holding. Gear collected during the hold can be destroyed even if it yields no new parts. Sellable cosmetics stay in the backpack as trash; existing trash and protected items are left alone.
 4. **Release the key** to stop. The HUD reports items kept, items dismantled, and new parts.
 
 ![In-game HUD showing how many pickups were kept or dismantled and how many new parts were unlocked.]({{ "/assets/mods/willow2/pickup-as-trash-vendor/bulk-hud.jpg" | relative_url }})
